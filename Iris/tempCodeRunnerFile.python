@@ -1,0 +1,26 @@
+#date due liste, primo di nome addendo il secondo di nome sottraendo
+# il programma deve generare una terza lista di nome risultato
+import random
+
+addendo = []
+sottraendo = []
+risultato = []
+
+def genera_liste()->list:
+    """Genera due liste di numeri casuali di dimensione specificata dall'utente."""
+    input_size = int(input("Inserisci la dimensione delle liste: "))
+    for i in range(input_size):
+        addendo.append(random.randint(1, 100))
+        sottraendo.append(random.randint(1, 100))
+    return addendo, sottraendo
+
+def sottrai_liste(addendo:list, sottraendo:list)->list:
+    """Sottrae gli elementi delle due liste e memorizza il risultato in una terza lista."""
+    for i in range (len(addendo)):
+        risultato.append(addendo[i] - sottraendo[i])
+    return risultato
+
+addendo, sottraendo = genera_liste()
+risultato = sottrai_liste(addendo, sottraendo)
+print(f"Addendo: {addendo}, sottraendo: {sottraendo}, Risultato: {risultato}")
+

@@ -1,0 +1,715 @@
+PassengerId,Name,Age,Sex,Survived,Embarked,Pclass,Cabin,SibSp,Parch
+1,"Braund, Mr. Owen Harris",22.0,male,0,S,3,,1,0
+2,"Cumings, Mrs. John Bradley (Florence Briggs Thayer)",38.0,female,1,C,1,C85,1,0
+3,"Heikkinen, Miss. Laina",26.0,female,1,S,3,,0,0
+4,"Futrelle, Mrs. Jacques Heath (Lily May Peel)",35.0,female,1,S,1,C123,1,0
+5,"Allen, Mr. William Henry",35.0,male,0,S,3,,0,0
+7,"McCarthy, Mr. Timothy J",54.0,male,0,S,1,E46,0,0
+8,"Palsson, Master. Gosta Leonard",2.0,male,0,S,3,,3,1
+9,"Johnson, Mrs. Oscar W (Elisabeth Vilhelmina Berg)",27.0,female,1,S,3,,0,2
+10,"Nasser, Mrs. Nicholas (Adele Achem)",14.0,female,1,C,2,,1,0
+11,"Sandstrom, Miss. Marguerite Rut",4.0,female,1,S,3,G6,1,1
+12,"Bonnell, Miss. Elizabeth",58.0,female,1,S,1,C103,0,0
+13,"Saundercock, Mr. William Henry",20.0,male,0,S,3,,0,0
+14,"Andersson, Mr. Anders Johan",39.0,male,0,S,3,,1,5
+15,"Vestrom, Miss. Hulda Amanda Adolfina",14.0,female,0,S,3,,0,0
+16,"Hewlett, Mrs. (Mary D Kingcome) ",55.0,female,1,S,2,,0,0
+17,"Rice, Master. Eugene",2.0,male,0,Q,3,,4,1
+19,"Vander Planke, Mrs. Julius (Emelia Maria Vandemoortele)",31.0,female,0,S,3,,1,0
+21,"Fynney, Mr. Joseph J",35.0,male,0,S,2,,0,0
+22,"Beesley, Mr. Lawrence",34.0,male,1,S,2,D56,0,0
+23,"McGowan, Miss. Anna ""Annie""",15.0,female,1,Q,3,,0,0
+24,"Sloper, Mr. William Thompson",28.0,male,1,S,1,A6,0,0
+25,"Palsson, Miss. Torborg Danira",8.0,female,0,S,3,,3,1
+26,"Asplund, Mrs. Carl Oscar (Selma Augusta Emilia Johansson)",38.0,female,1,S,3,,1,5
+28,"Fortune, Mr. Charles Alexander",19.0,male,0,S,1,C23 C25 C27,3,2
+31,"Uruchurtu, Don. Manuel E",40.0,male,0,C,1,,0,0
+34,"Wheadon, Mr. Edward H",66.0,male,0,S,2,,0,0
+35,"Meyer, Mr. Edgar Joseph",28.0,male,0,C,1,,1,0
+36,"Holverson, Mr. Alexander Oskar",42.0,male,0,S,1,,1,0
+38,"Cann, Mr. Ernest Charles",21.0,male,0,S,3,,0,0
+39,"Vander Planke, Miss. Augusta Maria",18.0,female,0,S,3,,2,0
+40,"Nicola-Yarred, Miss. Jamila",14.0,female,1,C,3,,1,0
+41,"Ahlin, Mrs. Johan (Johanna Persdotter Larsson)",40.0,female,0,S,3,,1,0
+42,"Turpin, Mrs. William John Robert (Dorothy Ann Wonnacott)",27.0,female,0,S,2,,1,0
+44,"Laroche, Miss. Simonne Marie Anne Andree",3.0,female,1,C,2,,1,2
+45,"Devaney, Miss. Margaret Delia",19.0,female,1,Q,3,,0,0
+50,"Arnold-Franchi, Mrs. Josef (Josefine Franchi)",18.0,female,0,S,3,,1,0
+51,"Panula, Master. Juha Niilo",7.0,male,0,S,3,,4,1
+52,"Nosworthy, Mr. Richard Cater",21.0,male,0,S,3,,0,0
+53,"Harper, Mrs. Henry Sleeper (Myna Haxtun)",49.0,female,1,C,1,D33,1,0
+54,"Faunthorpe, Mrs. Lizzie (Elizabeth Anne Wilkinson)",29.0,female,1,S,2,,1,0
+55,"Ostby, Mr. Engelhart Cornelius",65.0,male,0,C,1,B30,0,1
+57,"Rugg, Miss. Emily",21.0,female,1,S,2,,0,0
+58,"Novel, Mr. Mansouer",28.5,male,0,C,3,,0,0
+59,"West, Miss. Constance Mirium",5.0,female,1,S,2,,1,2
+60,"Goodwin, Master. William Frederick",11.0,male,0,S,3,,5,2
+61,"Sirayanian, Mr. Orsen",22.0,male,0,C,3,,0,0
+62,"Icard, Miss. Amelie",38.0,female,1,,1,B28,0,0
+63,"Harris, Mr. Henry Birkhardt",45.0,male,0,S,1,C83,1,0
+64,"Skoog, Master. Harald",4.0,male,0,S,3,,3,2
+67,"Nye, Mrs. (Elizabeth Ramell)",29.0,female,1,S,2,F33,0,0
+68,"Crease, Mr. Ernest James",19.0,male,0,S,3,,0,0
+69,"Andersson, Miss. Erna Alexandra",17.0,female,1,S,3,,4,2
+70,"Kink, Mr. Vincenz",26.0,male,0,S,3,,2,0
+71,"Jenkin, Mr. Stephen Curnow",32.0,male,0,S,2,,0,0
+72,"Goodwin, Miss. Lillian Amy",16.0,female,0,S,3,,5,2
+73,"Hood, Mr. Ambrose Jr",21.0,male,0,S,2,,0,0
+74,"Chronopoulos, Mr. Apostolos",26.0,male,0,C,3,,1,0
+75,"Bing, Mr. Lee",32.0,male,1,S,3,,0,0
+76,"Moen, Mr. Sigurd Hansen",25.0,male,0,S,3,F G73,0,0
+79,"Caldwell, Master. Alden Gates",0.83,male,1,S,2,,0,2
+80,"Dowdell, Miss. Elizabeth",30.0,female,1,S,3,,0,0
+81,"Waelens, Mr. Achille",22.0,male,0,S,3,,0,0
+82,"Sheerlinck, Mr. Jan Baptist",29.0,male,1,S,3,,0,0
+84,"Carrau, Mr. Francisco M",28.0,male,0,S,1,,0,0
+85,"Ilett, Miss. Bertha",17.0,female,1,S,2,,0,0
+86,"Backstrom, Mrs. Karl Alfred (Maria Mathilda Gustafsson)",33.0,female,1,S,3,,3,0
+87,"Ford, Mr. William Neal",16.0,male,0,S,3,,1,3
+89,"Fortune, Miss. Mabel Helen",23.0,female,1,S,1,C23 C25 C27,3,2
+90,"Celotti, Mr. Francesco",24.0,male,0,S,3,,0,0
+91,"Christmann, Mr. Emil",29.0,male,0,S,3,,0,0
+92,"Andreasson, Mr. Paul Edvin",20.0,male,0,S,3,,0,0
+93,"Chaffee, Mr. Herbert Fuller",46.0,male,0,S,1,E31,1,0
+94,"Dean, Mr. Bertram Frank",26.0,male,0,S,3,,1,2
+95,"Coxon, Mr. Daniel",59.0,male,0,S,3,,0,0
+97,"Goldschmidt, Mr. George B",71.0,male,0,C,1,A5,0,0
+98,"Greenfield, Mr. William Bertram",23.0,male,1,C,1,D10 D12,0,1
+99,"Doling, Mrs. John T (Ada Julia Bone)",34.0,female,1,S,2,,0,1
+100,"Kantor, Mr. Sinai",34.0,male,0,S,2,,1,0
+101,"Petranec, Miss. Matilda",28.0,female,0,S,3,,0,0
+103,"White, Mr. Richard Frasar",21.0,male,0,S,1,D26,0,1
+104,"Johansson, Mr. Gustaf Joel",33.0,male,0,S,3,,0,0
+105,"Gustafsson, Mr. Anders Vilhelm",37.0,male,0,S,3,,2,0
+106,"Mionoff, Mr. Stoytcho",28.0,male,0,S,3,,0,0
+107,"Salkjelsvik, Miss. Anna Kristine",21.0,female,1,S,3,,0,0
+109,"Rekic, Mr. Tido",38.0,male,0,S,3,,0,0
+111,"Porter, Mr. Walter Chamberlain",47.0,male,0,S,1,C110,0,0
+112,"Zabour, Miss. Hileni",14.5,female,0,C,3,,1,0
+113,"Barton, Mr. David John",22.0,male,0,S,3,,0,0
+114,"Jussila, Miss. Katriina",20.0,female,0,S,3,,1,0
+115,"Attalah, Miss. Malake",17.0,female,0,C,3,,0,0
+116,"Pekoniemi, Mr. Edvard",21.0,male,0,S,3,,0,0
+117,"Connors, Mr. Patrick",70.5,male,0,Q,3,,0,0
+118,"Turpin, Mr. William John Robert",29.0,male,0,S,2,,1,0
+119,"Baxter, Mr. Quigg Edmond",24.0,male,0,C,1,B58 B60,0,1
+120,"Andersson, Miss. Ellis Anna Maria",2.0,female,0,S,3,,4,2
+121,"Hickman, Mr. Stanley George",21.0,male,0,S,2,,2,0
+123,"Nasser, Mr. Nicholas",32.5,male,0,C,2,,1,0
+124,"Webber, Miss. Susan",32.5,female,1,S,2,E101,0,0
+125,"White, Mr. Percival Wayland",54.0,male,0,S,1,D26,0,1
+126,"Nicola-Yarred, Master. Elias",12.0,male,1,C,3,,1,0
+128,"Madsen, Mr. Fridtjof Arne",24.0,male,1,S,3,,0,0
+130,"Ekstrom, Mr. Johan",45.0,male,0,S,3,,0,0
+131,"Drazenoic, Mr. Jozef",33.0,male,0,C,3,,0,0
+132,"Coelho, Mr. Domingos Fernandeo",20.0,male,0,S,3,,0,0
+133,"Robins, Mrs. Alexander A (Grace Charity Laury)",47.0,female,0,S,3,,1,0
+134,"Weisz, Mrs. Leopold (Mathilde Francoise Pede)",29.0,female,1,S,2,,1,0
+135,"Sobey, Mr. Samuel James Hayden",25.0,male,0,S,2,,0,0
+136,"Richard, Mr. Emile",23.0,male,0,C,2,,0,0
+137,"Newsom, Miss. Helen Monypeny",19.0,female,1,S,1,D47,0,2
+138,"Futrelle, Mr. Jacques Heath",37.0,male,0,S,1,C123,1,0
+139,"Osen, Mr. Olaf Elon",16.0,male,0,S,3,,0,0
+140,"Giglio, Mr. Victor",24.0,male,0,C,1,B86,0,0
+142,"Nysten, Miss. Anna Sofia",22.0,female,1,S,3,,0,0
+143,"Hakkarainen, Mrs. Pekka Pietari (Elin Matilda Dolck)",24.0,female,1,S,3,,1,0
+144,"Burke, Mr. Jeremiah",19.0,male,0,Q,3,,0,0
+145,"Andrew, Mr. Edgardo Samuel",18.0,male,0,S,2,,0,0
+146,"Nicholls, Mr. Joseph Charles",19.0,male,0,S,2,,1,1
+147,"Andersson, Mr. August Edvard (""Wennerstrom"")",27.0,male,1,S,3,,0,0
+148,"Ford, Miss. Robina Maggie ""Ruby""",9.0,female,0,S,3,,2,2
+149,"Navratil, Mr. Michel (""Louis M Hoffman"")",36.5,male,0,S,2,F2,0,2
+150,"Byles, Rev. Thomas Roussel Davids",42.0,male,0,S,2,,0,0
+151,"Bateman, Rev. Robert James",51.0,male,0,S,2,,0,0
+152,"Pears, Mrs. Thomas (Edith Wearne)",22.0,female,1,S,1,C2,1,0
+153,"Meo, Mr. Alfonzo",55.5,male,0,S,3,,0,0
+154,"van Billiard, Mr. Austin Blyler",40.5,male,0,S,3,,0,2
+156,"Williams, Mr. Charles Duane",51.0,male,0,C,1,,0,1
+157,"Gilnagh, Miss. Katherine ""Katie""",16.0,female,1,Q,3,,0,0
+158,"Corn, Mr. Harry",30.0,male,0,S,3,,0,0
+161,"Cribb, Mr. John Hatfield",44.0,male,0,S,3,,0,1
+162,"Watt, Mrs. James (Elizabeth ""Bessie"" Inglis Milne)",40.0,female,1,S,2,,0,0
+163,"Bengtsson, Mr. John Viktor",26.0,male,0,S,3,,0,0
+164,"Calic, Mr. Jovo",17.0,male,0,S,3,,0,0
+165,"Panula, Master. Eino Viljami",1.0,male,0,S,3,,4,1
+166,"Goldsmith, Master. Frank John William ""Frankie""",9.0,male,1,S,3,,0,2
+168,"Skoog, Mrs. William (Anna Bernhardina Karlsson)",45.0,female,0,S,3,,1,4
+170,"Ling, Mr. Lee",28.0,male,0,S,3,,0,0
+171,"Van der hoef, Mr. Wyckoff",61.0,male,0,S,1,B19,0,0
+172,"Rice, Master. Arthur",4.0,male,0,Q,3,,4,1
+173,"Johnson, Miss. Eleanor Ileen",1.0,female,1,S,3,,1,1
+174,"Sivola, Mr. Antti Wilhelm",21.0,male,0,S,3,,0,0
+175,"Smith, Mr. James Clinch",56.0,male,0,C,1,A7,0,0
+176,"Klasen, Mr. Klas Albin",18.0,male,0,S,3,,1,1
+178,"Isham, Miss. Ann Elizabeth",50.0,female,0,C,1,C49,0,0
+179,"Hale, Mr. Reginald",30.0,male,0,S,2,,0,0
+180,"Leonard, Mr. Lionel",36.0,male,0,S,3,,0,0
+183,"Asplund, Master. Clarence Gustaf Hugo",9.0,male,0,S,3,,4,2
+184,"Becker, Master. Richard F",1.0,male,1,S,2,F4,2,1
+185,"Kink-Heilmann, Miss. Luise Gretchen",4.0,female,1,S,3,,0,2
+188,"Romaine, Mr. Charles Hallace (""Mr C Rolmane"")",45.0,male,1,S,1,,0,0
+189,"Bourke, Mr. John",40.0,male,0,Q,3,,1,1
+190,"Turcin, Mr. Stjepan",36.0,male,0,S,3,,0,0
+191,"Pinsky, Mrs. (Rosa)",32.0,female,1,S,2,,0,0
+192,"Carbines, Mr. William",19.0,male,0,S,2,,0,0
+193,"Andersen-Jensen, Miss. Carla Christine Nielsine",19.0,female,1,S,3,,1,0
+194,"Navratil, Master. Michel M",3.0,male,1,S,2,F2,1,1
+195,"Brown, Mrs. James Joseph (Margaret Tobin)",44.0,female,1,C,1,B4,0,0
+196,"Lurette, Miss. Elise",58.0,female,1,C,1,B80,0,0
+198,"Olsen, Mr. Karl Siegwart Andreas",42.0,male,0,S,3,,0,1
+200,"Yrois, Miss. Henriette (""Mrs Harbeck"")",24.0,female,0,S,2,,0,0
+201,"Vande Walle, Mr. Nestor Cyriel",28.0,male,0,S,3,,0,0
+203,"Johanson, Mr. Jakob Alfred",34.0,male,0,S,3,,0,0
+204,"Youseff, Mr. Gerious",45.5,male,0,C,3,,0,0
+205,"Cohen, Mr. Gurshon ""Gus""",18.0,male,1,S,3,,0,0
+206,"Strom, Miss. Telma Matilda",2.0,female,0,S,3,G6,0,1
+207,"Backstrom, Mr. Karl Alfred",32.0,male,0,S,3,,1,0
+208,"Albimona, Mr. Nassef Cassem",26.0,male,1,C,3,,0,0
+209,"Carr, Miss. Helen ""Ellen""",16.0,female,1,Q,3,,0,0
+210,"Blank, Mr. Henry",40.0,male,1,C,1,A31,0,0
+211,"Ali, Mr. Ahmed",24.0,male,0,S,3,,0,0
+212,"Cameron, Miss. Clear Annie",35.0,female,1,S,2,,0,0
+213,"Perkin, Mr. John Henry",22.0,male,0,S,3,,0,0
+214,"Givard, Mr. Hans Kristensen",30.0,male,0,S,2,,0,0
+216,"Newell, Miss. Madeleine",31.0,female,1,C,1,D36,1,0
+217,"Honkanen, Miss. Eliina",27.0,female,1,S,3,,0,0
+218,"Jacobsohn, Mr. Sidney Samuel",42.0,male,0,S,2,,1,0
+219,"Bazzani, Miss. Albina",32.0,female,1,C,1,D15,0,0
+220,"Harris, Mr. Walter",30.0,male,0,S,2,,0,0
+221,"Sunderland, Mr. Victor Francis",16.0,male,1,S,3,,0,0
+222,"Bracken, Mr. James H",27.0,male,0,S,2,,0,0
+223,"Green, Mr. George Henry",51.0,male,0,S,3,,0,0
+225,"Hoyt, Mr. Frederick Maxfield",38.0,male,1,S,1,C93,1,0
+226,"Berglund, Mr. Karl Ivar Sven",22.0,male,0,S,3,,0,0
+227,"Mellors, Mr. William John",19.0,male,1,S,2,,0,0
+228,"Lovell, Mr. John Hall (""Henry"")",20.5,male,0,S,3,,0,0
+229,"Fahlstrom, Mr. Arne Jonas",18.0,male,0,S,2,,0,0
+231,"Harris, Mrs. Henry Birkhardt (Irene Wallach)",35.0,female,1,S,1,C83,1,0
+232,"Larsson, Mr. Bengt Edvin",29.0,male,0,S,3,,0,0
+233,"Sjostedt, Mr. Ernst Adolf",59.0,male,0,S,2,,0,0
+234,"Asplund, Miss. Lillian Gertrud",5.0,female,1,S,3,,4,2
+235,"Leyson, Mr. Robert William Norman",24.0,male,0,S,2,,0,0
+237,"Hold, Mr. Stephen",44.0,male,0,S,2,,1,0
+238,"Collyer, Miss. Marjorie ""Lottie""",8.0,female,1,S,2,,0,2
+239,"Pengelly, Mr. Frederick William",19.0,male,0,S,2,,0,0
+240,"Hunt, Mr. George Henry",33.0,male,0,S,2,,0,0
+243,"Coleridge, Mr. Reginald Charles",29.0,male,0,S,2,,0,0
+244,"Maenpaa, Mr. Matti Alexanteri",22.0,male,0,S,3,,0,0
+245,"Attalah, Mr. Sleiman",30.0,male,0,C,3,,0,0
+246,"Minahan, Dr. William Edward",44.0,male,0,Q,1,C78,2,0
+247,"Lindahl, Miss. Agda Thorilda Viktoria",25.0,female,0,S,3,,0,0
+248,"Hamalainen, Mrs. William (Anna)",24.0,female,1,S,2,,0,2
+249,"Beckwith, Mr. Richard Leonard",37.0,male,1,S,1,D35,1,1
+250,"Carter, Rev. Ernest Courtenay",54.0,male,0,S,2,,1,0
+252,"Strom, Mrs. Wilhelm (Elna Matilda Persson)",29.0,female,0,S,3,G6,1,1
+253,"Stead, Mr. William Thomas",62.0,male,0,S,1,C87,0,0
+254,"Lobb, Mr. William Arthur",30.0,male,0,S,3,,1,0
+255,"Rosblom, Mrs. Viktor (Helena Wilhelmina)",41.0,female,0,S,3,,0,2
+256,"Touma, Mrs. Darwis (Hanne Youssef Razi)",29.0,female,1,C,3,,0,2
+258,"Cherry, Miss. Gladys",30.0,female,1,S,1,B77,0,0
+259,"Ward, Miss. Anna",35.0,female,1,C,1,,0,0
+260,"Parrish, Mrs. (Lutie Davis)",50.0,female,1,S,2,,0,1
+262,"Asplund, Master. Edvin Rojj Felix",3.0,male,1,S,3,,4,2
+263,"Taussig, Mr. Emil",52.0,male,0,S,1,E67,1,1
+264,"Harrison, Mr. William",40.0,male,0,S,1,B94,0,0
+266,"Reeves, Mr. David",36.0,male,0,S,2,,0,0
+267,"Panula, Mr. Ernesti Arvid",16.0,male,0,S,3,,4,1
+268,"Persson, Mr. Ernst Ulrik",25.0,male,1,S,3,,1,0
+269,"Graham, Mrs. William Thompson (Edith Junkins)",58.0,female,1,S,1,C125,0,1
+270,"Bissette, Miss. Amelia",35.0,female,1,S,1,C99,0,0
+272,"Tornquist, Mr. William Henry",25.0,male,1,S,3,,0,0
+273,"Mellinger, Mrs. (Elizabeth Anne Maidment)",41.0,female,1,S,2,,0,1
+274,"Natsch, Mr. Charles H",37.0,male,0,C,1,C118,0,1
+276,"Andrews, Miss. Kornelia Theodosia",63.0,female,1,S,1,D7,1,0
+277,"Lindblom, Miss. Augusta Charlotta",45.0,female,0,S,3,,0,0
+279,"Rice, Master. Eric",7.0,male,0,Q,3,,4,1
+280,"Abbott, Mrs. Stanton (Rosa Hunt)",35.0,female,1,S,3,,1,1
+281,"Duane, Mr. Frank",65.0,male,0,Q,3,,0,0
+282,"Olsson, Mr. Nils Johan Goransson",28.0,male,0,S,3,,0,0
+283,"de Pelsmaeker, Mr. Alfons",16.0,male,0,S,3,,0,0
+284,"Dorking, Mr. Edward Arthur",19.0,male,1,S,3,,0,0
+286,"Stankovic, Mr. Ivan",33.0,male,0,C,3,,0,0
+287,"de Mulder, Mr. Theodore",30.0,male,1,S,3,,0,0
+288,"Naidenoff, Mr. Penko",22.0,male,0,S,3,,0,0
+289,"Hosono, Mr. Masabumi",42.0,male,1,S,2,,0,0
+290,"Connolly, Miss. Kate",22.0,female,1,Q,3,,0,0
+291,"Barber, Miss. Ellen ""Nellie""",26.0,female,1,S,1,,0,0
+292,"Bishop, Mrs. Dickinson H (Helen Walton)",19.0,female,1,C,1,B49,1,0
+293,"Levy, Mr. Rene Jacques",36.0,male,0,C,2,D,0,0
+294,"Haas, Miss. Aloisia",24.0,female,0,S,3,,0,0
+295,"Mineff, Mr. Ivan",24.0,male,0,S,3,,0,0
+297,"Hanna, Mr. Mansour",23.5,male,0,C,3,,0,0
+298,"Allison, Miss. Helen Loraine",2.0,female,0,S,1,C22 C26,1,2
+300,"Baxter, Mrs. James (Helene DeLaudeniere Chaput)",50.0,female,1,C,1,B58 B60,0,1
+303,"Johnson, Mr. William Cahoone Jr",19.0,male,0,S,3,,0,0
+306,"Allison, Master. Hudson Trevor",0.92,male,1,S,1,C22 C26,1,2
+308,"Penasco y Castellana, Mrs. Victor de Satode (Maria Josefa Perez de Soto y Vallejo)",17.0,female,1,C,1,C65,1,0
+309,"Abelson, Mr. Samuel",30.0,male,0,C,2,,1,0
+310,"Francatelli, Miss. Laura Mabel",30.0,female,1,C,1,E36,0,0
+311,"Hays, Miss. Margaret Bechstein",24.0,female,1,C,1,C54,0,0
+312,"Ryerson, Miss. Emily Borie",18.0,female,1,C,1,B57 B59 B63 B66,2,2
+313,"Lahtinen, Mrs. William (Anna Sylfven)",26.0,female,0,S,2,,1,1
+314,"Hendekovic, Mr. Ignjac",28.0,male,0,S,3,,0,0
+315,"Hart, Mr. Benjamin",43.0,male,0,S,2,,1,1
+316,"Nilsson, Miss. Helmina Josefina",26.0,female,1,S,3,,0,0
+317,"Kantor, Mrs. Sinai (Miriam Sternin)",24.0,female,1,S,2,,1,0
+318,"Moraweck, Dr. Ernest",54.0,male,0,S,2,,0,0
+319,"Wick, Miss. Mary Natalie",31.0,female,1,S,1,C7,0,2
+320,"Spedden, Mrs. Frederic Oakley (Margaretta Corning Stone)",40.0,female,1,C,1,E34,1,1
+321,"Dennis, Mr. Samuel",22.0,male,0,S,3,,0,0
+322,"Danoff, Mr. Yoto",27.0,male,0,S,3,,0,0
+323,"Slayter, Miss. Hilda Mary",30.0,female,1,Q,2,,0,0
+324,"Caldwell, Mrs. Albert Francis (Sylvia Mae Harbaugh)",22.0,female,1,S,2,,1,1
+326,"Young, Miss. Marie Grice",36.0,female,1,C,1,C32,0,0
+327,"Nysveen, Mr. Johan Hansen",61.0,male,0,S,3,,0,0
+328,"Ball, Mrs. (Ada E Hall)",36.0,female,1,S,2,D,0,0
+329,"Goldsmith, Mrs. Frank John (Emily Alice Brown)",31.0,female,1,S,3,,1,1
+330,"Hippach, Miss. Jean Gertrude",16.0,female,1,C,1,B18,0,1
+332,"Partner, Mr. Austen",45.5,male,0,S,1,C124,0,0
+333,"Graham, Mr. George Edward",38.0,male,0,S,1,C91,0,1
+334,"Vander Planke, Mr. Leo Edmondus",16.0,male,0,S,3,,2,0
+337,"Pears, Mr. Thomas Clinton",29.0,male,0,S,1,C2,1,0
+338,"Burns, Miss. Elizabeth Margaret",41.0,female,1,C,1,E40,0,0
+339,"Dahl, Mr. Karl Edwart",45.0,male,1,S,3,,0,0
+340,"Blackwell, Mr. Stephen Weart",45.0,male,0,S,1,T,0,0
+341,"Navratil, Master. Edmond Roger",2.0,male,1,S,2,F2,1,1
+342,"Fortune, Miss. Alice Elizabeth",24.0,female,1,S,1,C23 C25 C27,3,2
+343,"Collander, Mr. Erik Gustaf",28.0,male,0,S,2,,0,0
+344,"Sedgwick, Mr. Charles Frederick Waddington",25.0,male,0,S,2,,0,0
+345,"Fox, Mr. Stanley Hubert",36.0,male,0,S,2,,0,0
+346,"Brown, Miss. Amelia ""Mildred""",24.0,female,1,S,2,F33,0,0
+347,"Smith, Miss. Marion Elsie",40.0,female,1,S,2,,0,0
+349,"Coutts, Master. William Loch ""William""",3.0,male,1,S,3,,1,1
+350,"Dimic, Mr. Jovan",42.0,male,0,S,3,,0,0
+351,"Odahl, Mr. Nils Martin",23.0,male,0,S,3,,0,0
+353,"Elias, Mr. Tannous",15.0,male,0,C,3,,1,1
+354,"Arnold-Franchi, Mr. Josef",25.0,male,0,S,3,,1,0
+356,"Vanden Steen, Mr. Leo Peter",28.0,male,0,S,3,,0,0
+357,"Bowerman, Miss. Elsie Edith",22.0,female,1,S,1,E33,0,1
+358,"Funk, Miss. Annie Clemmer",38.0,female,0,S,2,,0,0
+361,"Skoog, Mr. Wilhelm",40.0,male,0,S,3,,1,4
+362,"del Carlo, Mr. Sebastiano",29.0,male,0,C,2,,1,0
+363,"Barbara, Mrs. (Catherine David)",45.0,female,0,C,3,,0,1
+364,"Asim, Mr. Adola",35.0,male,0,S,3,,0,0
+366,"Adahl, Mr. Mauritz Nils Martin",30.0,male,0,S,3,,0,0
+367,"Warren, Mrs. Frank Manley (Anna Sophia Atkinson)",60.0,female,1,C,1,D37,1,0
+370,"Aubart, Mme. Leontine Pauline",24.0,female,1,C,1,B35,0,0
+371,"Harder, Mr. George Achilles",25.0,male,1,C,1,E50,1,0
+372,"Wiklund, Mr. Jakob Alfred",18.0,male,0,S,3,,1,0
+373,"Beavan, Mr. William Thomas",19.0,male,0,S,3,,0,0
+374,"Ringhini, Mr. Sante",22.0,male,0,C,1,,0,0
+375,"Palsson, Miss. Stina Viola",3.0,female,0,S,3,,3,1
+377,"Landergren, Miss. Aurora Adelia",22.0,female,1,S,3,,0,0
+378,"Widener, Mr. Harry Elkins",27.0,male,0,C,1,C82,0,2
+379,"Betros, Mr. Tannous",20.0,male,0,C,3,,0,0
+380,"Gustafsson, Mr. Karl Gideon",19.0,male,0,S,3,,0,0
+381,"Bidois, Miss. Rosalie",42.0,female,1,C,1,,0,0
+382,"Nakid, Miss. Maria (""Mary"")",1.0,female,1,C,3,,0,2
+383,"Tikkanen, Mr. Juho",32.0,male,0,S,3,,0,0
+384,"Holverson, Mrs. Alexander Oskar (Mary Aline Towner)",35.0,female,1,S,1,,1,0
+386,"Davies, Mr. Charles Henry",18.0,male,0,S,2,,0,0
+387,"Goodwin, Master. Sidney Leonard",1.0,male,0,S,3,,5,2
+388,"Buss, Miss. Kate",36.0,female,1,S,2,,0,0
+390,"Lehmann, Miss. Bertha",17.0,female,1,C,2,,0,0
+391,"Carter, Mr. William Ernest",36.0,male,1,S,1,B96 B98,1,2
+392,"Jansson, Mr. Carl Olof",21.0,male,1,S,3,,0,0
+393,"Gustafsson, Mr. Johan Birger",28.0,male,0,S,3,,2,0
+394,"Newell, Miss. Marjorie",23.0,female,1,C,1,D36,1,0
+395,"Sandstrom, Mrs. Hjalmar (Agnes Charlotta Bengtsson)",24.0,female,1,S,3,G6,0,2
+396,"Johansson, Mr. Erik",22.0,male,0,S,3,,0,0
+397,"Olsson, Miss. Elina",31.0,female,0,S,3,,0,0
+398,"McKane, Mr. Peter David",46.0,male,0,S,2,,0,0
+399,"Pain, Dr. Alfred",23.0,male,0,S,2,,0,0
+400,"Trout, Mrs. William H (Jessie L)",28.0,female,1,S,2,,0,0
+401,"Niskanen, Mr. Juha",39.0,male,1,S,3,,0,0
+402,"Adams, Mr. John",26.0,male,0,S,3,,0,0
+403,"Jussila, Miss. Mari Aina",21.0,female,0,S,3,,1,0
+404,"Hakkarainen, Mr. Pekka Pietari",28.0,male,0,S,3,,1,0
+405,"Oreskovic, Miss. Marija",20.0,female,0,S,3,,0,0
+406,"Gale, Mr. Shadrach",34.0,male,0,S,2,,1,0
+407,"Widegren, Mr. Carl/Charles Peter",51.0,male,0,S,3,,0,0
+408,"Richards, Master. William Rowe",3.0,male,1,S,2,,1,1
+409,"Birkeland, Mr. Hans Martin Monsen",21.0,male,0,S,3,,0,0
+413,"Minahan, Miss. Daisy E",33.0,female,1,Q,1,C78,1,0
+415,"Sundman, Mr. Johan Julian",44.0,male,1,S,3,,0,0
+417,"Drew, Mrs. James Vivian (Lulu Thorne Christian)",34.0,female,1,S,2,,1,1
+418,"Silven, Miss. Lyyli Karoliina",18.0,female,1,S,2,,0,2
+419,"Matthews, Mr. William John",30.0,male,0,S,2,,0,0
+420,"Van Impe, Miss. Catharina",10.0,female,0,S,3,,0,2
+422,"Charters, Mr. David",21.0,male,0,Q,3,,0,0
+423,"Zimmerman, Mr. Leo",29.0,male,0,S,3,,0,0
+424,"Danbom, Mrs. Ernst Gilbert (Anna Sigrid Maria Brogren)",28.0,female,0,S,3,,1,1
+425,"Rosblom, Mr. Viktor Richard",18.0,male,0,S,3,,1,1
+427,"Clarke, Mrs. Charles V (Ada Maria Winfield)",28.0,female,1,S,2,,1,0
+428,"Phillips, Miss. Kate Florence (""Mrs Kate Louise Phillips Marshall"")",19.0,female,1,S,2,,0,0
+430,"Pickard, Mr. Berk (Berk Trembisky)",32.0,male,1,S,3,E10,0,0
+431,"Bjornstrom-Steffansson, Mr. Mauritz Hakan",28.0,male,1,S,1,C52,0,0
+433,"Louch, Mrs. Charles Alexander (Alice Adelaide Slow)",42.0,female,1,S,2,,1,0
+434,"Kallio, Mr. Nikolai Erland",17.0,male,0,S,3,,0,0
+435,"Silvey, Mr. William Baird",50.0,male,0,S,1,E44,1,0
+436,"Carter, Miss. Lucile Polk",14.0,female,1,S,1,B96 B98,1,2
+437,"Ford, Miss. Doolina Margaret ""Daisy""",21.0,female,0,S,3,,2,2
+438,"Richards, Mrs. Sidney (Emily Hocking)",24.0,female,1,S,2,,2,3
+439,"Fortune, Mr. Mark",64.0,male,0,S,1,C23 C25 C27,1,4
+440,"Kvillner, Mr. Johan Henrik Johannesson",31.0,male,0,S,2,,0,0
+441,"Hart, Mrs. Benjamin (Esther Ada Bloomfield)",45.0,female,1,S,2,,1,1
+442,"Hampe, Mr. Leon",20.0,male,0,S,3,,0,0
+443,"Petterson, Mr. Johan Emil",25.0,male,0,S,3,,1,0
+444,"Reynaldo, Ms. Encarnacion",28.0,female,1,S,2,,0,0
+446,"Dodge, Master. Washington",4.0,male,1,S,1,A34,0,2
+447,"Mellinger, Miss. Madeleine Violet",13.0,female,1,S,2,,0,1
+448,"Seward, Mr. Frederic Kimber",34.0,male,1,S,1,,0,0
+449,"Baclini, Miss. Marie Catherine",5.0,female,1,C,3,,2,1
+450,"Peuchen, Major. Arthur Godfrey",52.0,male,1,S,1,C104,0,0
+451,"West, Mr. Edwy Arthur",36.0,male,0,S,2,,1,2
+453,"Foreman, Mr. Benjamin Laventall",30.0,male,0,C,1,C111,0,0
+454,"Goldenberg, Mr. Samuel L",49.0,male,1,C,1,C92,1,0
+456,"Jalsevac, Mr. Ivan",29.0,male,1,C,3,,0,0
+457,"Millet, Mr. Francis Davis",65.0,male,0,S,1,E38,0,0
+459,"Toomey, Miss. Ellen",50.0,female,1,S,2,,0,0
+461,"Anderson, Mr. Harry",48.0,male,1,S,1,E12,0,0
+462,"Morley, Mr. William",34.0,male,0,S,3,,0,0
+463,"Gee, Mr. Arthur H",47.0,male,0,S,1,E63,0,0
+464,"Milling, Mr. Jacob Christian",48.0,male,0,S,2,,0,0
+466,"Goncalves, Mr. Manuel Estanslas",38.0,male,0,S,3,,0,0
+468,"Smart, Mr. John Montgomery",56.0,male,0,S,1,,0,0
+470,"Baclini, Miss. Helene Barbara",0.75,female,1,C,3,,2,1
+472,"Cacic, Mr. Luka",38.0,male,0,S,3,,0,0
+473,"West, Mrs. Edwy Arthur (Ada Mary Worth)",33.0,female,1,S,2,,1,2
+474,"Jerwan, Mrs. Amin S (Marie Marthe Thuillard)",23.0,female,1,C,2,D,0,0
+475,"Strandberg, Miss. Ida Sofia",22.0,female,0,S,3,,0,0
+477,"Renouf, Mr. Peter Henry",34.0,male,0,S,2,,1,0
+478,"Braund, Mr. Lewis Richard",29.0,male,0,S,3,,1,0
+479,"Karlsson, Mr. Nils August",22.0,male,0,S,3,,0,0
+480,"Hirvonen, Miss. Hildur E",2.0,female,1,S,3,,0,1
+481,"Goodwin, Master. Harold Victor",9.0,male,0,S,3,,5,2
+483,"Rouse, Mr. Richard Henry",50.0,male,0,S,3,,0,0
+484,"Turkula, Mrs. (Hedwig)",63.0,female,1,S,3,,0,0
+485,"Bishop, Mr. Dickinson H",25.0,male,1,C,1,B49,1,0
+487,"Hoyt, Mrs. Frederick Maxfield (Jane Anne Forby)",35.0,female,1,S,1,C93,1,0
+488,"Kent, Mr. Edward Austin",58.0,male,0,C,1,B37,0,0
+489,"Somerton, Mr. Francis William",30.0,male,0,S,3,,0,0
+490,"Coutts, Master. Eden Leslie ""Neville""",9.0,male,1,S,3,,1,1
+492,"Windelov, Mr. Einar",21.0,male,0,S,3,,0,0
+493,"Molson, Mr. Harry Markland",55.0,male,0,S,1,C30,0,0
+494,"Artagaveytia, Mr. Ramon",71.0,male,0,C,1,,0,0
+495,"Stanley, Mr. Edward Roland",21.0,male,0,S,3,,0,0
+497,"Eustis, Miss. Elizabeth Mussey",54.0,female,1,C,1,D20,1,0
+499,"Allison, Mrs. Hudson J C (Bessie Waldo Daniels)",25.0,female,0,S,1,C22 C26,1,2
+500,"Svensson, Mr. Olof",24.0,male,0,S,3,,0,0
+501,"Calic, Mr. Petar",17.0,male,0,S,3,,0,0
+502,"Canavan, Miss. Mary",21.0,female,0,Q,3,,0,0
+504,"Laitinen, Miss. Kristina Sofia",37.0,female,0,S,3,,0,0
+505,"Maioni, Miss. Roberta",16.0,female,1,S,1,B79,0,0
+506,"Penasco y Castellana, Mr. Victor de Satode",18.0,male,0,C,1,C65,1,0
+507,"Quick, Mrs. Frederick Charles (Jane Richards)",33.0,female,1,S,2,,0,2
+509,"Olsen, Mr. Henry Margido",28.0,male,0,S,3,,0,0
+510,"Lang, Mr. Fang",26.0,male,1,S,3,,0,0
+511,"Daly, Mr. Eugene Patrick",29.0,male,1,Q,3,,0,0
+513,"McGough, Mr. James Robert",36.0,male,1,S,1,E25,0,0
+514,"Rothschild, Mrs. Martin (Elizabeth L. Barrett)",54.0,female,1,C,1,,1,0
+515,"Coleff, Mr. Satio",24.0,male,0,S,3,,0,0
+516,"Walker, Mr. William Anderson",47.0,male,0,S,1,D46,0,0
+517,"Lemore, Mrs. (Amelia Milley)",34.0,female,1,S,2,F33,0,0
+519,"Angle, Mrs. William A (Florence ""Mary"" Agnes Hughes)",36.0,female,1,S,2,,1,0
+520,"Pavlovic, Mr. Stefo",32.0,male,0,S,3,,0,0
+521,"Perreault, Miss. Anne",30.0,female,1,S,1,B73,0,0
+522,"Vovk, Mr. Janko",22.0,male,0,S,3,,0,0
+524,"Hippach, Mrs. Louis Albert (Ida Sophia Fischer)",44.0,female,1,C,1,B18,0,1
+526,"Farrell, Mr. James",40.5,male,0,Q,3,,0,0
+527,"Ridsdale, Miss. Lucy",50.0,female,1,S,2,,0,0
+529,"Salonen, Mr. Johan Werner",39.0,male,0,S,3,,0,0
+530,"Hocking, Mr. Richard George",23.0,male,0,S,2,,2,1
+531,"Quick, Miss. Phyllis May",2.0,female,1,S,2,,1,1
+533,"Elias, Mr. Joseph Jr",17.0,male,0,C,3,,1,1
+535,"Cacic, Miss. Marija",30.0,female,0,S,3,,0,0
+536,"Hart, Miss. Eva Miriam",7.0,female,1,S,2,,0,2
+537,"Butt, Major. Archibald Willingham",45.0,male,0,S,1,B38,0,0
+538,"LeRoy, Miss. Bertha",30.0,female,1,C,1,,0,0
+540,"Frolicher, Miss. Hedwig Margaritha",22.0,female,1,C,1,B39,0,2
+541,"Crosby, Miss. Harriet R",36.0,female,1,S,1,B22,0,2
+542,"Andersson, Miss. Ingeborg Constanzia",9.0,female,0,S,3,,4,2
+543,"Andersson, Miss. Sigrid Elisabeth",11.0,female,0,S,3,,4,2
+544,"Beane, Mr. Edward",32.0,male,1,S,2,,1,0
+545,"Douglas, Mr. Walter Donald",50.0,male,0,C,1,C86,1,0
+546,"Nicholson, Mr. Arthur Ernest",64.0,male,0,S,1,,0,0
+547,"Beane, Mrs. Edward (Ethel Clarke)",19.0,female,1,S,2,,1,0
+549,"Goldsmith, Mr. Frank John",33.0,male,0,S,3,,1,1
+550,"Davies, Master. John Morgan Jr",8.0,male,1,S,2,,1,1
+551,"Thayer, Mr. John Borland Jr",17.0,male,1,C,1,C70,0,2
+552,"Sharp, Mr. Percival James R",27.0,male,0,S,2,,0,0
+554,"Leeni, Mr. Fahim (""Philip Zenni"")",22.0,male,1,C,3,,0,0
+555,"Ohman, Miss. Velin",22.0,female,1,S,3,,0,0
+556,"Wright, Mr. George",62.0,male,0,S,1,,0,0
+557,"Duff Gordon, Lady. (Lucille Christiana Sutherland) (""Mrs Morgan"")",48.0,female,1,C,1,A16,1,0
+559,"Taussig, Mrs. Emil (Tillie Mandelbaum)",39.0,female,1,S,1,E67,1,1
+560,"de Messemaeker, Mrs. Guillaume Joseph (Emma)",36.0,female,1,S,3,,1,0
+562,"Sivic, Mr. Husein",40.0,male,0,S,3,,0,0
+563,"Norman, Mr. Robert Douglas",28.0,male,0,S,2,,0,0
+566,"Davies, Mr. Alfred J",24.0,male,0,S,3,,2,0
+567,"Stoytcheff, Mr. Ilia",19.0,male,0,S,3,,0,0
+568,"Palsson, Mrs. Nils (Alma Cornelia Berglund)",29.0,female,0,S,3,,0,4
+570,"Jonsson, Mr. Carl",32.0,male,1,S,3,,0,0
+571,"Harris, Mr. George",62.0,male,1,S,2,,0,0
+572,"Appleton, Mrs. Edward Dale (Charlotte Lamson)",53.0,female,1,S,1,C101,2,0
+573,"Flynn, Mr. John Irwin (""Irving"")",36.0,male,1,S,1,E25,0,0
+575,"Rush, Mr. Alfred George John",16.0,male,0,S,3,,0,0
+576,"Patchett, Mr. George",19.0,male,0,S,3,,0,0
+577,"Garside, Miss. Ethel",34.0,female,1,S,2,,0,0
+578,"Silvey, Mrs. William Baird (Alice Munger)",39.0,female,1,S,1,E44,1,0
+580,"Jussila, Mr. Eiriik",32.0,male,1,S,3,,0,0
+581,"Christy, Miss. Julie Rachel",25.0,female,1,S,2,,1,1
+582,"Thayer, Mrs. John Borland (Marian Longstreth Morris)",39.0,female,1,C,1,C68,1,1
+583,"Downton, Mr. William James",54.0,male,0,S,2,,0,0
+584,"Ross, Mr. John Hugo",36.0,male,0,C,1,A10,0,0
+586,"Taussig, Miss. Ruth",18.0,female,1,S,1,E68,0,2
+587,"Jarvis, Mr. John Denzil",47.0,male,0,S,2,,0,0
+588,"Frolicher-Stehli, Mr. Maxmillian",60.0,male,1,C,1,B41,1,1
+589,"Gilinski, Mr. Eliezer",22.0,male,0,S,3,,0,0
+591,"Rintamaki, Mr. Matti",35.0,male,0,S,3,,0,0
+592,"Stephenson, Mrs. Walter Bertram (Martha Eustis)",52.0,female,1,C,1,D20,1,0
+593,"Elsbury, Mr. William James",47.0,male,0,S,3,,0,0
+595,"Chapman, Mr. John Henry",37.0,male,0,S,2,,1,0
+596,"Van Impe, Mr. Jean Baptiste",36.0,male,0,S,3,,1,1
+598,"Johnson, Mr. Alfred",49.0,male,0,S,3,,0,0
+600,"Duff Gordon, Sir. Cosmo Edmund (""Mr Morgan"")",49.0,male,1,C,1,A20,1,0
+601,"Jacobsohn, Mrs. Sidney Samuel (Amy Frances Christy)",24.0,female,1,S,2,,2,1
+604,"Torber, Mr. Ernst William",44.0,male,0,S,3,,0,0
+605,"Homer, Mr. Harry (""Mr E Haven"")",35.0,male,1,C,1,,0,0
+606,"Lindell, Mr. Edvard Bengtsson",36.0,male,0,S,3,,1,0
+607,"Karaic, Mr. Milan",30.0,male,0,S,3,,0,0
+608,"Daniel, Mr. Robert Williams",27.0,male,1,S,1,,0,0
+609,"Laroche, Mrs. Joseph (Juliette Marie Louise Lafargue)",22.0,female,1,C,2,,1,2
+610,"Shutes, Miss. Elizabeth W",40.0,female,1,S,1,C125,0,0
+611,"Andersson, Mrs. Anders Johan (Alfrida Konstantia Brogren)",39.0,female,0,S,3,,1,5
+615,"Brocklebank, Mr. William Alfred",35.0,male,0,S,3,,0,0
+616,"Herman, Miss. Alice",24.0,female,1,S,2,,1,2
+617,"Danbom, Mr. Ernst Gilbert",34.0,male,0,S,3,,1,1
+618,"Lobb, Mrs. William Arthur (Cordelia K Stanlick)",26.0,female,0,S,3,,1,0
+619,"Becker, Miss. Marion Louise",4.0,female,1,S,2,F4,2,1
+620,"Gavey, Mr. Lawrence",26.0,male,0,S,2,,0,0
+621,"Yasbeck, Mr. Antoni",27.0,male,0,C,3,,1,0
+622,"Kimball, Mr. Edwin Nelson Jr",42.0,male,1,S,1,D19,1,0
+623,"Nakid, Mr. Sahid",20.0,male,1,C,3,,1,1
+624,"Hansen, Mr. Henry Damsgaard",21.0,male,0,S,3,,0,0
+625,"Bowen, Mr. David John ""Dai""",21.0,male,0,S,3,,0,0
+626,"Sutton, Mr. Frederick",61.0,male,0,S,1,D50,0,0
+627,"Kirkland, Rev. Charles Leonard",57.0,male,0,Q,2,,0,0
+628,"Longley, Miss. Gretchen Fiske",21.0,female,1,S,1,D9,0,0
+629,"Bostandyeff, Mr. Guentcho",26.0,male,0,S,3,,0,0
+631,"Barkworth, Mr. Algernon Henry Wilson",80.0,male,1,S,1,A23,0,0
+632,"Lundahl, Mr. Johan Svensson",51.0,male,0,S,3,,0,0
+633,"Stahelin-Maeglin, Dr. Max",32.0,male,1,C,1,B50,0,0
+635,"Skoog, Miss. Mabel",9.0,female,0,S,3,,3,2
+636,"Davis, Miss. Mary",28.0,female,1,S,2,,0,0
+637,"Leinonen, Mr. Antti Gustaf",32.0,male,0,S,3,,0,0
+638,"Collyer, Mr. Harvey",31.0,male,0,S,2,,1,1
+639,"Panula, Mrs. Juha (Maria Emilia Ojala)",41.0,female,0,S,3,,0,5
+641,"Jensen, Mr. Hans Peder",20.0,male,0,S,3,,0,0
+642,"Sagesser, Mlle. Emma",24.0,female,1,C,1,B35,0,0
+643,"Skoog, Miss. Margit Elizabeth",2.0,female,0,S,3,,3,2
+645,"Baclini, Miss. Eugenie",0.75,female,1,C,3,,2,1
+646,"Harper, Mr. Henry Sleeper",48.0,male,1,C,1,D33,1,0
+647,"Cor, Mr. Liudevit",19.0,male,0,S,3,,0,0
+648,"Simonius-Blumer, Col. Oberst Alfons",56.0,male,1,C,1,A26,0,0
+650,"Stanley, Miss. Amy Zillah Elsie",23.0,female,1,S,3,,0,0
+652,"Doling, Miss. Elsie",18.0,female,1,S,2,,0,1
+653,"Kalvik, Mr. Johannes Halvorsen",21.0,male,0,S,3,,0,0
+655,"Hegarty, Miss. Hanora ""Nora""",18.0,female,0,Q,3,,0,0
+656,"Hickman, Mr. Leonard Mark",24.0,male,0,S,2,,2,0
+658,"Bourke, Mrs. John (Catherine)",32.0,female,0,Q,3,,1,1
+659,"Eitemiller, Mr. George Floyd",23.0,male,0,S,2,,0,0
+660,"Newell, Mr. Arthur Webster",58.0,male,0,C,1,D48,0,2
+661,"Frauenthal, Dr. Henry William",50.0,male,1,S,1,,2,0
+662,"Badt, Mr. Mohamed",40.0,male,0,C,3,,0,0
+663,"Colley, Mr. Edward Pomeroy",47.0,male,0,S,1,E58,0,0
+664,"Coleff, Mr. Peju",36.0,male,0,S,3,,0,0
+665,"Lindqvist, Mr. Eino William",20.0,male,1,S,3,,1,0
+666,"Hickman, Mr. Lewis",32.0,male,0,S,2,,2,0
+667,"Butler, Mr. Reginald Fenton",25.0,male,0,S,2,,0,0
+669,"Cook, Mr. Jacob",43.0,male,0,S,3,,0,0
+671,"Brown, Mrs. Thomas William Solomon (Elizabeth Catherine Ford)",40.0,female,1,S,2,,1,1
+672,"Davidson, Mr. Thornton",31.0,male,0,S,1,B71,1,0
+673,"Mitchell, Mr. Henry Michael",70.0,male,0,S,2,,0,0
+674,"Wilhelms, Mr. Charles",31.0,male,1,S,2,,0,0
+676,"Edvardsson, Mr. Gustaf Hjalmar",18.0,male,0,S,3,,0,0
+677,"Sawyer, Mr. Frederick Charles",24.5,male,0,S,3,,0,0
+678,"Turja, Miss. Anna Sofia",18.0,female,1,S,3,,0,0
+679,"Goodwin, Mrs. Frederick (Augusta Tyler)",43.0,female,0,S,3,,1,6
+680,"Cardeza, Mr. Thomas Drake Martinez",36.0,male,1,C,1,B51 B53 B55,0,1
+682,"Hassab, Mr. Hammad",27.0,male,1,C,1,D49,0,0
+683,"Olsvigen, Mr. Thor Anderson",20.0,male,0,S,3,,0,0
+684,"Goodwin, Mr. Charles Edward",14.0,male,0,S,3,,5,2
+685,"Brown, Mr. Thomas William Solomon",60.0,male,0,S,2,,1,1
+686,"Laroche, Mr. Joseph Philippe Lemercier",25.0,male,0,C,2,,1,2
+687,"Panula, Mr. Jaako Arnold",14.0,male,0,S,3,,4,1
+688,"Dakic, Mr. Branko",19.0,male,0,S,3,,0,0
+689,"Fischer, Mr. Eberhard Thelander",18.0,male,0,S,3,,0,0
+690,"Madill, Miss. Georgette Alexandra",15.0,female,1,S,1,B5,0,1
+691,"Dick, Mr. Albert Adrian",31.0,male,1,S,1,B20,1,0
+692,"Karun, Miss. Manca",4.0,female,1,C,3,,0,1
+694,"Saad, Mr. Khalil",25.0,male,0,C,3,,0,0
+695,"Weir, Col. John",60.0,male,0,S,1,,0,0
+696,"Chapman, Mr. Charles Henry",52.0,male,0,S,2,,0,0
+697,"Kelly, Mr. James",44.0,male,0,S,3,,0,0
+699,"Thayer, Mr. John Borland",49.0,male,0,C,1,C68,1,1
+700,"Humblen, Mr. Adolf Mathias Nicolai Olsen",42.0,male,0,S,3,F G63,0,0
+701,"Astor, Mrs. John Jacob (Madeleine Talmadge Force)",18.0,female,1,C,1,C62 C64,1,0
+702,"Silverthorne, Mr. Spencer Victor",35.0,male,1,S,1,E24,0,0
+703,"Barbara, Miss. Saiide",18.0,female,0,C,3,,0,1
+704,"Gallagher, Mr. Martin",25.0,male,0,Q,3,,0,0
+705,"Hansen, Mr. Henrik Juul",26.0,male,0,S,3,,1,0
+706,"Morley, Mr. Henry Samuel (""Mr Henry Marshall"")",39.0,male,0,S,2,,0,0
+707,"Kelly, Mrs. Florence ""Fannie""",45.0,female,1,S,2,,0,0
+708,"Calderhead, Mr. Edward Pennington",42.0,male,1,S,1,E24,0,0
+709,"Cleaver, Miss. Alice",22.0,female,1,S,1,,0,0
+711,"Mayne, Mlle. Berthe Antonine (""Mrs de Villiers"")",24.0,female,1,C,1,C90,0,0
+713,"Taylor, Mr. Elmer Zebley",48.0,male,1,S,1,C126,1,0
+714,"Larsson, Mr. August Viktor",29.0,male,0,S,3,,0,0
+715,"Greenberg, Mr. Samuel",52.0,male,0,S,2,,0,0
+716,"Soholt, Mr. Peter Andreas Lauritz Andersen",19.0,male,0,S,3,F G73,0,0
+717,"Endres, Miss. Caroline Louise",38.0,female,1,C,1,C45,0,0
+718,"Troutt, Miss. Edwina Celia ""Winnie""",27.0,female,1,S,2,E101,0,0
+720,"Johnson, Mr. Malkolm Joackim",33.0,male,0,S,3,,0,0
+721,"Harper, Miss. Annie Jessie ""Nina""",6.0,female,1,S,2,,0,1
+722,"Jensen, Mr. Svend Lauritz",17.0,male,0,S,3,,1,0
+723,"Gillespie, Mr. William Henry",34.0,male,0,S,2,,0,0
+724,"Hodges, Mr. Henry Price",50.0,male,0,S,2,,0,0
+725,"Chambers, Mr. Norman Campbell",27.0,male,1,S,1,E8,1,0
+726,"Oreskovic, Mr. Luka",20.0,male,0,S,3,,0,0
+727,"Renouf, Mrs. Peter Henry (Lillian Jefferys)",30.0,female,1,S,2,,3,0
+729,"Bryhl, Mr. Kurt Arnold Gottfrid",25.0,male,0,S,2,,1,0
+730,"Ilmakangas, Miss. Pieta Sofia",25.0,female,0,S,3,,1,0
+731,"Allen, Miss. Elisabeth Walton",29.0,female,1,S,1,B5,0,0
+732,"Hassan, Mr. Houssein G N",11.0,male,0,C,3,,0,0
+734,"Berriman, Mr. William John",23.0,male,0,S,2,,0,0
+735,"Troupiansky, Mr. Moses Aaron",23.0,male,0,S,2,,0,0
+736,"Williams, Mr. Leslie",28.5,male,0,S,3,,0,0
+737,"Ford, Mrs. Edward (Margaret Ann Watson)",48.0,female,0,S,3,,1,3
+738,"Lesurer, Mr. Gustave J",35.0,male,1,C,1,B101,0,0
+742,"Cavendish, Mr. Tyrell William",36.0,male,0,S,1,C46,1,0
+743,"Ryerson, Miss. Susan Parker ""Suzette""",21.0,female,1,C,1,B57 B59 B63 B66,2,2
+744,"McNamee, Mr. Neal",24.0,male,0,S,3,,1,0
+745,"Stranden, Mr. Juho",31.0,male,1,S,3,,0,0
+746,"Crosby, Capt. Edward Gifford",70.0,male,0,S,1,B22,1,1
+747,"Abbott, Mr. Rossmore Edward",16.0,male,0,S,3,,1,1
+748,"Sinkkonen, Miss. Anna",30.0,female,1,S,2,,0,0
+749,"Marvin, Mr. Daniel Warner",19.0,male,0,S,1,D30,1,0
+750,"Connaghton, Mr. Michael",31.0,male,0,Q,3,,0,0
+751,"Wells, Miss. Joan",4.0,female,1,S,2,,1,1
+752,"Moor, Master. Meier",6.0,male,1,S,3,E121,0,1
+753,"Vande Velde, Mr. Johannes Joseph",33.0,male,0,S,3,,0,0
+754,"Jonkoff, Mr. Lalio",23.0,male,0,S,3,,0,0
+755,"Herman, Mrs. Samuel (Jane Laver)",48.0,female,1,S,2,,1,2
+756,"Hamalainen, Master. Viljo",0.67,male,1,S,2,,1,1
+757,"Carlsson, Mr. August Sigfrid",28.0,male,0,S,3,,0,0
+758,"Bailey, Mr. Percy Andrew",18.0,male,0,S,2,,0,0
+759,"Theobald, Mr. Thomas Leonard",34.0,male,0,S,3,,0,0
+760,"Rothes, the Countess. of (Lucy Noel Martha Dyer-Edwards)",33.0,female,1,S,1,B77,0,0
+762,"Nirva, Mr. Iisakki Antino Aijo",41.0,male,0,S,3,,0,0
+763,"Barah, Mr. Hanna Assi",20.0,male,1,C,3,,0,0
+764,"Carter, Mrs. William Ernest (Lucile Polk)",36.0,female,1,S,1,B96 B98,1,2
+765,"Eklund, Mr. Hans Linus",16.0,male,0,S,3,,0,0
+766,"Hogeboom, Mrs. John C (Anna Andrews)",51.0,female,1,S,1,D11,1,0
+768,"Mangan, Miss. Mary",30.5,female,0,Q,3,,0,0
+770,"Gronnestad, Mr. Daniel Danielsen",32.0,male,0,S,3,,0,0
+771,"Lievens, Mr. Rene Aime",24.0,male,0,S,3,,0,0
+772,"Jensen, Mr. Niels Peder",48.0,male,0,S,3,,0,0
+773,"Mack, Mrs. (Mary)",57.0,female,0,S,2,E77,0,0
+775,"Hocking, Mrs. Elizabeth (Eliza Needs)",54.0,female,1,S,2,,1,3
+776,"Myhrman, Mr. Pehr Fabian Oliver Malkolm",18.0,male,0,S,3,,0,0
+778,"Emanuel, Miss. Virginia Ethel",5.0,female,1,S,3,,0,0
+780,"Robert, Mrs. Edward Scott (Elisabeth Walton McMillan)",43.0,female,1,S,1,B3,0,1
+781,"Ayoub, Miss. Banoura",13.0,female,1,C,3,,0,0
+782,"Dick, Mrs. Albert Adrian (Vera Gillespie)",17.0,female,1,S,1,B20,1,0
+783,"Long, Mr. Milton Clyde",29.0,male,0,S,1,D6,0,0
+785,"Ali, Mr. William",25.0,male,0,S,3,,0,0
+786,"Harmer, Mr. Abraham (David Lishin)",25.0,male,0,S,3,,0,0
+787,"Sjoblom, Miss. Anna Sofia",18.0,female,1,S,3,,0,0
+788,"Rice, Master. George Hugh",8.0,male,0,Q,3,,4,1
+789,"Dean, Master. Bertram Vere",1.0,male,1,S,3,,1,2
+790,"Guggenheim, Mr. Benjamin",46.0,male,0,C,1,B82 B84,0,0
+792,"Gaskell, Mr. Alfred",16.0,male,0,S,2,,0,0
+795,"Dantcheff, Mr. Ristiu",25.0,male,0,S,3,,0,0
+796,"Otter, Mr. Richard",39.0,male,0,S,2,,0,0
+797,"Leader, Dr. Alice (Farnham)",49.0,female,1,S,1,D17,0,0
+798,"Osman, Mrs. Mara",31.0,female,1,S,3,,0,0
+799,"Ibrahim Shawah, Mr. Yousseff",30.0,male,0,C,3,,0,0
+800,"Van Impe, Mrs. Jean Baptiste (Rosalie Paula Govaert)",30.0,female,0,S,3,,1,1
+801,"Ponesell, Mr. Martin",34.0,male,0,S,2,,0,0
+802,"Collyer, Mrs. Harvey (Charlotte Annie Tate)",31.0,female,1,S,2,,1,1
+803,"Carter, Master. William Thornton II",11.0,male,1,S,1,B96 B98,1,2
+804,"Thomas, Master. Assad Alexander",0.42,male,1,C,3,,0,1
+805,"Hedman, Mr. Oskar Arvid",27.0,male,1,S,3,,0,0
+806,"Johansson, Mr. Karl Johan",31.0,male,0,S,3,,0,0
+807,"Andrews, Mr. Thomas Jr",39.0,male,0,S,1,A36,0,0
+808,"Pettersson, Miss. Ellen Natalia",18.0,female,0,S,3,,0,0
+809,"Meyer, Mr. August",39.0,male,0,S,2,,0,0
+810,"Chambers, Mrs. Norman Campbell (Bertha Griggs)",33.0,female,1,S,1,E8,1,0
+811,"Alexander, Mr. William",26.0,male,0,S,3,,0,0
+812,"Lester, Mr. James",39.0,male,0,S,3,,0,0
+813,"Slemen, Mr. Richard James",35.0,male,0,S,2,,0,0
+814,"Andersson, Miss. Ebba Iris Alfrida",6.0,female,0,S,3,,4,2
+815,"Tomlin, Mr. Ernest Portage",30.5,male,0,S,3,,0,0
+817,"Heininen, Miss. Wendla Maria",23.0,female,0,S,3,,0,0
+818,"Mallet, Mr. Albert",31.0,male,0,C,2,,1,1
+819,"Holm, Mr. John Fredrik Alexander",43.0,male,0,S,3,,0,0
+820,"Skoog, Master. Karl Thorsten",10.0,male,0,S,3,,3,2
+821,"Hays, Mrs. Charles Melville (Clara Jennings Gregg)",52.0,female,1,S,1,B69,1,1
+822,"Lulic, Mr. Nikola",27.0,male,1,S,3,,0,0
+823,"Reuchlin, Jonkheer. John George",38.0,male,0,S,1,,0,0
+824,"Moor, Mrs. (Beila)",27.0,female,1,S,3,E121,0,1
+825,"Panula, Master. Urho Abraham",2.0,male,0,S,3,,4,1
+828,"Mallet, Master. Andre",1.0,male,1,C,2,,0,2
+830,"Stone, Mrs. George Nelson (Martha Evelyn)",62.0,female,1,,1,B28,0,0
+831,"Yasbeck, Mrs. Antoni (Selini Alexander)",15.0,female,1,C,3,,1,0
+832,"Richards, Master. George Sibley",0.83,male,1,S,2,,1,1
+834,"Augustsson, Mr. Albert",23.0,male,0,S,3,,0,0
+835,"Allum, Mr. Owen George",18.0,male,0,S,3,,0,0
+836,"Compton, Miss. Sara Rebecca",39.0,female,1,C,1,E49,1,1
+837,"Pasic, Mr. Jakob",21.0,male,0,S,3,,0,0
+839,"Chip, Mr. Chang",32.0,male,1,S,3,,0,0
+841,"Alhomaki, Mr. Ilmari Rudolf",20.0,male,0,S,3,,0,0
+842,"Mudd, Mr. Thomas Charles",16.0,male,0,S,2,,0,0
+843,"Serepeca, Miss. Augusta",30.0,female,1,C,1,,0,0
+844,"Lemberopolous, Mr. Peter L",34.5,male,0,C,3,,0,0
+845,"Culumovic, Mr. Jeso",17.0,male,0,S,3,,0,0
+846,"Abbing, Mr. Anthony",42.0,male,0,S,3,,0,0
+848,"Markoff, Mr. Marin",35.0,male,0,C,3,,0,0
+849,"Harper, Rev. John",28.0,male,0,S,2,,0,1
+851,"Andersson, Master. Sigvard Harald Elias",4.0,male,0,S,3,,4,2
+852,"Svensson, Mr. Johan",74.0,male,0,S,3,,0,0
+853,"Boulos, Miss. Nourelain",9.0,female,0,C,3,,1,1
+854,"Lines, Miss. Mary Conover",16.0,female,1,S,1,D28,0,1
+855,"Carter, Mrs. Ernest Courtenay (Lilian Hughes)",44.0,female,0,S,2,,1,0
+856,"Aks, Mrs. Sam (Leah Rosen)",18.0,female,1,S,3,,0,1
+857,"Wick, Mrs. George Dennick (Mary Hitchcock)",45.0,female,1,S,1,,1,1
+858,"Daly, Mr. Peter Denis ",51.0,male,1,S,1,E17,0,0
+859,"Baclini, Mrs. Solomon (Latifa Qurban)",24.0,female,1,C,3,,0,3
+861,"Hansen, Mr. Claus Peter",41.0,male,0,S,3,,2,0
+862,"Giles, Mr. Frederick Edward",21.0,male,0,S,2,,1,0
+863,"Swift, Mrs. Frederick Joel (Margaret Welles Barron)",48.0,female,1,S,1,D17,0,0
+865,"Gill, Mr. John William",24.0,male,0,S,2,,0,0
+866,"Bystrom, Mrs. (Karolina)",42.0,female,1,S,2,,0,0
+867,"Duran y More, Miss. Asuncion",27.0,female,1,C,2,,1,0
+868,"Roebling, Mr. Washington Augustus II",31.0,male,0,S,1,A24,0,0
+870,"Johnson, Master. Harold Theodor",4.0,male,1,S,3,,1,1
+871,"Balkic, Mr. Cerin",26.0,male,0,S,3,,0,0
+872,"Beckwith, Mrs. Richard Leonard (Sallie Monypeny)",47.0,female,1,S,1,D35,1,1
+873,"Carlsson, Mr. Frans Olof",33.0,male,0,S,1,B51 B53 B55,0,0
+874,"Vander Cruyssen, Mr. Victor",47.0,male,0,S,3,,0,0
+875,"Abelson, Mrs. Samuel (Hannah Wizosky)",28.0,female,1,C,2,,1,0
+876,"Najib, Miss. Adele Kiamie ""Jane""",15.0,female,1,C,3,,0,0
+877,"Gustafsson, Mr. Alfred Ossian",20.0,male,0,S,3,,0,0
+878,"Petroff, Mr. Nedelio",19.0,male,0,S,3,,0,0
+880,"Potter, Mrs. Thomas Jr (Lily Alexenia Wilson)",56.0,female,1,C,1,C50,0,1
+881,"Shelley, Mrs. William (Imanita Parrish Hall)",25.0,female,1,S,2,,0,1
+882,"Markun, Mr. Johann",33.0,male,0,S,3,,0,0
+883,"Dahlberg, Miss. Gerda Ulrika",22.0,female,0,S,3,,0,0
+884,"Banfield, Mr. Frederick James",28.0,male,0,S,2,,0,0
+885,"Sutehall, Mr. Henry Jr",25.0,male,0,S,3,,0,0
+886,"Rice, Mrs. William (Margaret Norton)",39.0,female,0,Q,3,,0,5
+887,"Montvila, Rev. Juozas",27.0,male,0,S,2,,0,0
+888,"Graham, Miss. Margaret Edith",19.0,female,1,S,1,B42,0,0
+890,"Behr, Mr. Karl Howell",26.0,male,1,C,1,C148,0,0
+891,"Dooley, Mr. Patrick",32.0,male,0,Q,3,,0,0
